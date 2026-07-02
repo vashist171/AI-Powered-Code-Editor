@@ -1,12 +1,5 @@
-#  AI Diagnostic Studio (LLM-Powered Frontend IDE)
+#  AI Code Studio 
 
-[![Electron](https://img.shields.io/badge/Electron-28.3.3-3178C6?logo=electron&logoColor=white&style=for-the-badge)](https://www.electronjs.org/)
-[![React](https://img.shields.io/badge/React-18.x-61DAFB?logo=react&logoColor=black&style=for-the-badge)](https://react.dev/)
-[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-3.x-38B2AC?logo=tailwindcss&logoColor=white&style=for-the-badge)](https://tailwindcss.com/)
-[![Express](https://img.shields.io/badge/Express-4.x-000000?logo=express&logoColor=white&style=for-the-badge)](https://expressjs.com/)
-[![Socket.io](https://img.shields.io/badge/Socket.io-4.x-010101?logo=socket.io&logoColor=white&style=for-the-badge)](https://socket.io/)
-[![ESLint](https://img.shields.io/badge/ESLint-8.56.0-4B32C3?logo=eslint&logoColor=white&style=for-the-badge)](https://eslint.org/)
-[![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](LICENSE)
 
 An enterprise-grade, desktop-native code editor and diagnostic IDE featuring **real-time peer collaboration**, **multi-engine AI assistance** with an "Accept/Reject" Git-like diff review flow, **recursive four-tier static code analysis**, and **natural language full-stack autonomous project generation**.
 
